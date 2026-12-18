@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+out/
+
+# Logs and editor/OS clutter
+*.log
+npm-debug.log*
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Local-only files
+.env
+*.local.json

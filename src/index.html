@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' file:; img-src 'self' file: data:; style-src 'self' 'unsafe-inline'; script-src 'self'">
+  <title>Game Library</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-view="home" class="booting">
+  <canvas id="ambient-lo" aria-hidden="true"></canvas>
+  <canvas id="ambient" aria-hidden="true"></canvas>
+  <div id="bg" aria-hidden="true">
+    <div class="bg-layer"></div>
+    <div class="bg-layer"></div>
+    <div class="bg-shade"></div>
+  </div>
+
+  <header id="topbar">
+    <nav class="tabs">
+      <button class="tab" data-nav data-key="tab:home" data-tab="home">Games</button>
+      <button class="tab" data-nav data-key="tab:library" data-tab="library">Library</button>
+    </nav>
+    <div class="top-right">
+      <button class="icon-btn" data-nav data-key="top:search" id="searchBtn" title="Search"></button>
+      <button class="icon-btn" data-nav data-key="top:settings" id="settingsBtn" title="Settings"></button>
+      <button class="avatar" data-nav data-key="top:avatar" id="avatarBtn" title="Profile"></button>
+      <div class="clock" id="clock"></div>
+      <div class="win-controls">
+        <button data-win="minimize" title="Minimize"></button>
+        <button data-win="maximize" title="Maximize"></button>
+        <button data-win="quit" title="Close" class="close"></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="home" class="view">
+    <div id="row"><div id="track"></div></div>
+    <section id="hub"></section>
+    <section id="cards"><div id="card-track"></div></section>
+  </main>
+
+  <main id="library" class="view panel-view"></main>
+  <main id="settings" class="view panel-view"></main>
+
+  <div id="playing">
+    <div class="p-inner">
+      <span class="kicker">Now playing</span>
+      <h1 id="p-name"></h1>
+      <div id="p-time"></div>
+      <p class="p-note">Game Library will come back when you close the game.</p>
+      <button class="pill" data-nav data-key="p-stop" id="p-stop">I'm done playing</button>
+    </div>
+  </div>
+
+  <div id="launch" aria-hidden="true"><div class="l-art"></div><div class="l-logo"></div></div>
+
+  <div id="boot">
+    <canvas id="intro" aria-hidden="true"></canvas>
+    <div class="boot-word" aria-hidden="true">GAME LIBRARY</div>
+    <div class="welcome">
+      <h2 class="w-title">Who's playing?</h2>
+      <div class="w-users">
+        <button class="w-user" data-nav data-key="boot:user">
+          <span class="w-ring"><span class="avatar big" id="w-avatar"></span></span>
+          <span class="w-name" id="w-name"></span>
+          <span class="w-sub" id="w-sub"></span>
+        </button>
+      </div>
+      <p class="w-hint" id="w-hint"></p>
+    </div>
+    <div class="boot-foot"><span class="boot-foot-mark"></span><span>GAME LIBRARY</span></div>
+    <div class="boot-clock" id="boot-clock"></div>
+  </div>
+
+  <div id="modal-root"></div>
+  <div id="toast" role="status"></div>
+  <footer id="hints"></footer>
+  <span id="tile-probe" aria-hidden="true"></span>
+
+  <script src="app.js"></script>
+</body>
+</html>

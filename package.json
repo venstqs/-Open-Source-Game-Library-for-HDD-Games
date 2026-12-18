@@ -1,0 +1,27 @@
+{
+  "name": "game-library-manager",
+  "productName": "Game Library",
+  "version": "1.0.0",
+  "description": "A console-style fullscreen launcher for the PC games on your drives.",
+  "main": "main.js",
+  "private": true,
+  "license": "MIT",
+  "author": "venstqs",
+  "homepage": "https://github.com/venstqs/-Open-Source-Game-Library-for-HDD-Games#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/venstqs/-Open-Source-Game-Library-for-HDD-Games.git"
+  },
+  "bugs": {
+    "url": "https://github.com/venstqs/-Open-Source-Game-Library-for-HDD-Games/issues"
+  },
+  "keywords": ["game-launcher", "game-library", "electron", "controller", "big-picture", "windows"],
+  "scripts": {
+    "start": "electron .",
+    "package": "electron-packager . \"Game Library\" --platform=win32 --arch=x64 --icon=build/icon.ico --out=dist --overwrite --asar --ignore=^/dist --ignore=^/build --ignore=^/docs --ignore=\\.md$"
+  },
+  "devDependencies": {
+    "@electron/packager": "^20.3.1",
+    "electron": "^45.8.2"
+  }
+}
